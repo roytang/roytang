@@ -6,11 +6,11 @@ Visit the site: [https://roytang.net](https://roytang.net)
 
 Latest blog posts:
 
+- [Network Effect by Martha Wells (Murderbot Diaries book 5)](https://roytang.net/2026/12/network-effect/)
 - [Weeknotes 2026-12-06](https://roytang.net/2026/12/weeknotes-12-06/)
 - [Weeknotes 2026-11-29](https://roytang.net/2026/11/weeknotes-11-29/)
 - [MTG: Reality Fracture](https://roytang.net/2026/11/mtg-fra/)
 - [A Postcard](https://roytang.net/2026/11/postcard/)
-- [Weeknotes 2026-11-22](https://roytang.net/2026/11/weeknotes-11-22/)
 
 [View all posts](https://roytang.net/blog)
 
