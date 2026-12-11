@@ -26,11 +26,11 @@ Latest shared links:
 
 Latest notes:
 
+- [Dec. 11, 2026, 8:03 a.m. ](https://roytang.net/2026/12/117764744810130651/): I got the The Oracle archetype! https://indieweb.social/@roytang/wrapstodon/2026/dcf3247a8d2cf278 #Wrapstodon2026
 - [Dec. 10, 2026, 12:19 a.m. ](https://roytang.net/2026/12/117757257002585377/): #GenAI slop Youtube thumbnail =&gt; &quot;Don&#x27;t recommend channel&quot;
 - [Dec. 4, 2026, 3:02 a.m. ](https://roytang.net/2026/12/117723926567313561/): 
 - [Dec. 3, 2026, 5:39 a.m. ](https://roytang.net/2026/12/117718882630067914/): Oh, the Mastodon web UI has been updated on our server. Not yet sure how I feel about the new design, but I wish I had taken a screenshot of the old one for posterity.
 - [Nov. 29, 2026, 1:57 p.m. ](https://roytang.net/2026/11/117698189417829093/): Reason no. 14,723 why I dislike #GenAI: I spent most of my software dev career making sure code was well-written, maintainable, efficient and performant. And these techbros really went &quot;Nah, we don&#x27;t need all that&quot; and decided to just waste a lot of hardware and money and natural resources in order to simply brute force everything. I find that deeply offensive.
-- [Nov. 27, 2026, 2:56 p.m. ](https://roytang.net/2026/11/117687095378869795/): I hate that I am starting to get used to how expensive everything is these days
 
 [View all notes](https://roytang.net/notes)
 
