@@ -6,11 +6,11 @@ Visit the site: [https://roytang.net](https://roytang.net)
 
 Latest blog posts:
 
+- [The Complete Marvel Run 2026 Update: Punisher, Uncanny X-Men, Excalibur, etc](https://roytang.net/2026/12/cmr-2026/)
 - [Weeknotes 2026-12-13](https://roytang.net/2026/12/weeknotes-12-13/)
 - [Network Effect by Martha Wells (Murderbot Diaries book 5)](https://roytang.net/2026/12/network-effect/)
 - [Weeknotes 2026-12-06](https://roytang.net/2026/12/weeknotes-12-06/)
 - [Weeknotes 2026-11-29](https://roytang.net/2026/11/weeknotes-11-29/)
-- [MTG: Reality Fracture](https://roytang.net/2026/11/mtg-fra/)
 
 [View all posts](https://roytang.net/blog)
 
