@@ -16,11 +16,11 @@ Latest blog posts:
 
 Latest shared links:
 
+- [The Ed&#x27;s Up - Ugh, Fine, Let’s Talk About AI • Buttondown](https://roytang.net/2026/12/a601466bd7ed2103310986347a7b6adf/)
 - [xkcd: Internet Friends](https://roytang.net/2026/12/4194357df46c747108d2d364891a493a/)
 - [I should have loved biology  By James Somers](https://roytang.net/2026/12/b2f74b41d0336f3e54c6cbcc2f29ac60/)
 - [Growing a Human: The First 30 Weeks](https://roytang.net/2026/12/9a20f7bb3a4b7781eb474d6655c45534/)
 - [Galileo&#x27;s Basilisk — hex_m_hell](https://roytang.net/2026/12/08e8b9fa309aacd8d2f244a27f5959b6/)
-- [“LLMs are the new compilers,” said the joker to the thief § Scott Smitelli](https://roytang.net/2026/12/721c6adf27bcc4c4583e9a5757482e92/)
 
 [View all links](https://roytang.net/links)
 
