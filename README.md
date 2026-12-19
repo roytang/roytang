@@ -16,11 +16,11 @@ Latest blog posts:
 
 Latest shared links:
 
+- [Deciphering Glyph ::        Programming Isn&#x27;t Special](https://roytang.net/2026/12/1d3a2af5913ed1900709c6c33485d1f8/)
+- [The Age of Bulverism is Here  - by JA Westenberg](https://roytang.net/2026/12/c4601221f710731b55194df874f2c914/)
 - [How building an HTML-first site doubled our users overnight](https://roytang.net/2026/11/8af5ef51c7ae326b655c6ed9dfb019f5/)
 - [You Must Remember This](https://roytang.net/2026/11/9853549c976adc3b1695f2f873473530/)
 - [Anarchist calisthenics - A Working Library](https://roytang.net/2026/11/ca8237d686cc3c7831608ec917153852/)
-- [On Moving Goalposts](https://roytang.net/2026/11/c4f632e3b71616bf1ec94cf4f4fb775a/)
-- [If you love a website, back it up - The Future Is Now](https://roytang.net/2026/11/13907fb6bee5da75356789fabfd08756/)
 
 [View all links](https://roytang.net/links)
 
