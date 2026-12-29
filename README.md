@@ -6,11 +6,11 @@ Visit the site: [https://roytang.net](https://roytang.net)
 
 Latest blog posts:
 
+- [Resident Evil Requiem (PS5)](https://roytang.net/2026/12/resident-evil-requiem/)
 - [Weeknotes 2026-12-27 Season Finale](https://roytang.net/2026/12/weeknotes-12-27/)
 - [Weeknotes 2026-12-20](https://roytang.net/2026/12/weeknotes-12-20/)
 - [The Complete Marvel Run 2026 Update: Punisher, Uncanny X-Men, Excalibur, etc](https://roytang.net/2026/12/cmr-2026/)
 - [Weeknotes 2026-12-13](https://roytang.net/2026/12/weeknotes-12-13/)
-- [Network Effect by Martha Wells (Murderbot Diaries book 5)](https://roytang.net/2026/12/network-effect/)
 
 [View all posts](https://roytang.net/blog)
 
