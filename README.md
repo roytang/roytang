@@ -26,11 +26,11 @@ Latest shared links:
 
 Latest notes:
 
+- [Dec. 30, 2026, 7:24 a.m. ](https://roytang.net/2026/12/117872174368268978/): 2026 recap: This year I started a running file titled &quot;Poop Log&quot;. This is what it&#x27;s like to be old.
 - [Dec. 28, 2026, 8:46 a.m. ](https://roytang.net/2026/12/117861174038931340/): @joel but what about your stats and games completed (or started?!?) in the last 3-4 days of 2026?
 - [Dec. 25, 2026, 5:43 a.m. ](https://roytang.net/2026/12/117843465720777348/): Merry Christmas fediverse!
 - [Dec. 11, 2026, 8:03 a.m. ](https://roytang.net/2026/12/117764744810130651/): I got the The Oracle archetype! https://indieweb.social/@roytang/wrapstodon/2026/dcf3247a8d2cf278 #Wrapstodon2026
 - [Dec. 10, 2026, 12:19 a.m. ](https://roytang.net/2026/12/117757257002585377/): #GenAI slop Youtube thumbnail =&gt; &quot;Don&#x27;t recommend channel&quot;
-- [Dec. 4, 2026, 3:02 a.m. ](https://roytang.net/2026/12/117723926567313561/): 
 
 [View all notes](https://roytang.net/notes)
 
