@@ -6,11 +6,11 @@ Visit the site: [https://roytang.net](https://roytang.net)
 
 Latest blog posts:
 
+- [Movies / TV - November &amp; December + 2026 Recap](https://roytang.net/2027/01/movies-tv-nov-dec-2026-recap/)
 - [Super Mario Galaxy 2 (Switch)](https://roytang.net/2026/12/super-mario-galaxy2/)
 - [Resident Evil Requiem (PS5)](https://roytang.net/2026/12/resident-evil-requiem/)
 - [Weeknotes 2026-12-27 Season Finale](https://roytang.net/2026/12/weeknotes-12-27/)
 - [Weeknotes 2026-12-20](https://roytang.net/2026/12/weeknotes-12-20/)
-- [The Complete Marvel Run 2026 Update: Punisher, Uncanny X-Men, Excalibur, etc](https://roytang.net/2026/12/cmr-2026/)
 
 [View all posts](https://roytang.net/blog)
 
